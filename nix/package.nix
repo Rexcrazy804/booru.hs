@@ -14,7 +14,7 @@
   http-conduit,
   lib,
   network-uri,
-  optparse-applicative_0_19_0_0,
+  optparse-applicative,
   split,
   template-haskell,
   text,
@@ -57,7 +57,7 @@ in
       http-client
       http-conduit
       network-uri
-      optparse-applicative_0_19_0_0
+      optparse-applicative
       split
       text
       toml-parser
